@@ -1,30 +1,30 @@
 {
     "environment": {
-        "skybox": "Forest",
-        "level_name": "Test level",
-        "dev_minutes": "0",
-        "dev_seconds": "21",
-        "dev_blocks": "12"
+        "skybox": "Mountains",
+        "level_name": "Mountains map ultra",
+        "dev_minutes": "1",
+        "dev_seconds": "23",
+        "dev_blocks": "29"
     },
     "spawnpoints": [
         {
             "name": "Spawnpoint 0",
-            "position": "(1, 0, 0)",
-            "rotation": "(0.00000, 0.70711, 0.00000, -0.70711)",
+            "position": "(3, 1, 1)",
+            "rotation": "(0.00000, 1.00000, 0.00000, 0.00000)",
             "options": []
         },
         {
             "name": "Spawnpoint 1",
-            "position": "(-1, 0, 0)",
-            "rotation": "(0.00000, 0.70711, 0.00000, 0.70711)",
+            "position": "(3, 1, -5)",
+            "rotation": "(0.00000, 0.70711, 0.00000, -0.70711)",
             "options": []
         }
     ],
     "flags": [
         {
             "name": "Flag 0",
-            "position": "(0, 0, 0)",
-            "rotation": "(0.00000, 0.70711, 0.00000, 0.70711)",
+            "position": "(-3, 1, -3)",
+            "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
             "options": [
                 {
                     "Timed": "False"
@@ -33,75 +33,135 @@
                     "Seconds for win": "0"
                 }
             ]
-        },
-        {
-            "name": "Flag 1",
-            "position": "(-1, 0, -1)",
-            "rotation": "(0.00000, 0.70711, 0.00000, 0.70711)",
-            "options": [
-                {
-                    "Timed": "True"
-                },
-                {
-                    "Seconds for win": "5"
-                }
-            ]
         }
     ],
     "level": [
+        { "name": "Full Block 0", "position": "(0, 0, 4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+        { "name": "Full Block 1", "position": "(1, 0, 4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+        { "name": "Full Block 2", "position": "(2, 0, 4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+        { "name": "Full Block 3", "position": "(3, 0, 4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+        { "name": "Full Block 4", "position": "(3, 0, 3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+        { "name": "Full Block 5", "position": "(3, 0, 2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+        { "name": "Full Block 6", "position": "(3, 0, 1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Red" }] },
+
+        { "name": "Full Block 7", "position": "(0, 0, 3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Yellow" }] },
+        { "name": "Full Block 8", "position": "(0, 0, 2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Yellow" }] },
+        { "name": "Full Block 9", "position": "(0, 0, 1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Yellow" }] },
+        { "name": "Full Block 10", "position": "(0, 0, 0)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Yellow" }] },
+        { "name": "Full Block 11", "position": "(1, 0, 0)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Yellow" }] },
+
+        { "name": "Full Block 12", "position": "(1, 0, 3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 13", "position": "(2, 0, 3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 14", "position": "(1, 0, 2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 15", "position": "(1, 0, 1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+
+        { "name": "Full Block 16", "position": "(-4, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 17", "position": "(-3, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 18", "position": "(-2, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 19", "position": "(-4, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 20", "position": "(-3, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Orange" }] },
+        { "name": "Full Block 21", "position": "(-2, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 22", "position": "(-4, 0, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 23", "position": "(-3, 0, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 24", "position": "(-2, 0, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+
+        { "name": "Full Block 25", "position": "(-1, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 26", "position": "(0, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 27", "position": "(1, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 28", "position": "(2, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 29", "position": "(3, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 30", "position": "(-1, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 31", "position": "(0, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 32", "position": "(1, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 33", "position": "(2, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 34", "position": "(3, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+        { "name": "Full Block 35", "position": "(3, 0, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Gray" }] },
+
+        { "name": "Full Block 36", "position": "(4, 0, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Green" }] },
+        { "name": "Full Block 37", "position": "(4, 0, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Green" }] },
+        { "name": "Full Block 38", "position": "(4, 0, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Green" }] },
+        { "name": "Full Block 39", "position": "(4, 0, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Green" }] },
+        { "name": "Full Block 40", "position": "(3, 0, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "Green" }] },
+
+        { "name": "Full Block 41", "position": "(-1, 1, 5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 42", "position": "(0, 1, 5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 43", "position": "(1, 1, 5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 44", "position": "(2, 1, 5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 45", "position": "(3, 1, 5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 46", "position": "(4, 1, 5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 47", "position": "(-1, 1, 4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 48", "position": "(-1, 1, 3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 49", "position": "(-1, 1, 2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 50", "position": "(-1, 1, 1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 51", "position": "(-1, 1, 0)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 52", "position": "(4, 1, 4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 53", "position": "(4, 1, 3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 54", "position": "(4, 1, 2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 55", "position": "(4, 1, 1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 56", "position": "(4, 1, 0)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 57", "position": "(2, 1, 2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 58", "position": "(2, 1, 1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 59", "position": "(2, 1, 0)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 60", "position": "(3, 1, 0)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+
+        { "name": "Full Block 61", "position": "(-5, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 62", "position": "(-4, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 63", "position": "(-3, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 64", "position": "(-2, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 65", "position": "(-1, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 66", "position": "(0, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 67", "position": "(1, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 68", "position": "(2, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 69", "position": "(3, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 70", "position": "(4, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 71", "position": "(5, 1, -1)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+
+        { "name": "Full Block 72", "position": "(-5, 1, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 73", "position": "(-5, 1, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 74", "position": "(-5, 1, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 75", "position": "(-5, 1, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 76", "position": "(-4, 1, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 77", "position": "(-3, 1, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 78", "position": "(-2, 1, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+
+        { "name": "Full Block 79", "position": "(-1, 1, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 80", "position": "(0, 1, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 81", "position": "(1, 1, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 82", "position": "(2, 1, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 83", "position": "(2, 1, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 84", "position": "(2, 1, -6)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 85", "position": "(3, 1, -6)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 86", "position": "(4, 1, -6)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 87", "position": "(5, 1, -6)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 88", "position": "(5, 1, -5)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 89", "position": "(5, 1, -4)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 90", "position": "(5, 1, -3)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+        { "name": "Full Block 91", "position": "(5, 1, -2)", "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)", "options": [{ "Color": "White" }] },
+
         {
-            "name": "Full Block 3",
-            "position": "(0, 0, -1)",
-            "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
-            "options": [
-                {
-                    "Color": "White"
-                }
-            ]
-        },
-        {
-            "name": "Full Block 5",
-            "position": "(0, 0, 1)",
-            "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
-            "options": [
-                {
-                    "Color": "White"
-                }
-            ]
-        },
-        {
-            "name": "Full Block 6",
-            "position": "(1, 0, -1)",
-            "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
-            "options": [
-                {
-                    "Color": "White"
-                }
-            ]
-        },
-        {
-            "name": "Moving Platform 0",
-            "position": "(1, 1, -1)",
+            "name": "Lifting Door 0",
+            "position": "(2, 1, -2)",
             "rotation": "(0.00000, 0.70711, 0.00000, 0.70711)",
             "options": [
                 {
                     "Color": "Red"
-                },
-                {
-                    "Floor count": "3"
-                },
-                {
-                    "Floor distance": "2"
-                },
-                {
-                    "Movement speed": "10"
                 }
             ]
         },
         {
-            "name": "Lifting Door 0",
-            "position": "(0, 1, 1)",
+            "name": "Lifting Door 1",
+            "position": "(0, 1, 2)",
             "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
+            "options": [
+                {
+                    "Color": "Green"
+                }
+            ]
+        },
+        {
+            "name": "Lifting Door 2",
+            "position": "(-1, 1, -2)",
+            "rotation": "(0.00000, 0.70711, 0.00000, 0.70711)",
             "options": [
                 {
                     "Color": "Yellow"
@@ -110,14 +170,31 @@
         },
         {
             "name": "Pressure Plate 0",
-            "position": "(0, 1, -1)",
+            "position": "(0, 1, 4)",
             "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
             "options": [
                 {
-                    "Moving Platform 0": "Activate"
-                },
+                    "Lifting Door 0": "Activate"
+                }
+            ]
+        },
+        {
+            "name": "Pressure Plate 1",
+            "position": "(4, 1, -2)",
+            "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
+            "options": [
                 {
-                    "Lifting Door 0": "Hold"
+                    "Lifting Door 1": "Activate"
+                }
+            ]
+        },
+        {
+            "name": "Pressure Plate 2",
+            "position": "(1, 1, 0)",
+            "rotation": "(0.00000, 0.00000, 0.00000, 1.00000)",
+            "options": [
+                {
+                    "Lifting Door 2": "Hold"
                 }
             ]
         }
